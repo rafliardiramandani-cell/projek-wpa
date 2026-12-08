@@ -1,0 +1,17 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "provider": {
+    "coding-portal": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "Coding Portal",
+      "options": {
+        "baseURL": "https://coding-portal.premiumportal.id/api/v1"
+      },
+      "models": {
+        "qwen3.8-flash": {
+          "name": "qwen3.8 flash"
+        }
+      }
+    }
+  }
+}
